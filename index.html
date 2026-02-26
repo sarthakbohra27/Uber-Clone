@@ -1,0 +1,1223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="uber.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=BBH+Bartle&family=Badeen+Display&family=League+Spartan:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/*  HEADER  */
+
+header {
+  background-color: #000;
+  width: 100vw;              
+  height: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  z-index: 1;
+  top: 0px;
+  
+}
+
+header > div {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+header h1 {
+  color: #fff;
+}
+
+header a {
+  text-decoration: none;
+  color: #fff;
+  padding: 10px;
+  border-radius: 20px;
+}
+
+header a:hover {
+  background-color: #333;
+  transition: 0.3s ease;
+}
+
+#right-header button {
+  padding: 5px 18px;
+  border-radius: 10px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+}
+
+#right-header button:hover {
+  background-color: #d5d5d5;
+  transition: 0.3s;
+}
+
+/*  COMMON MARGINS  */
+
+.marginbox-left {
+  margin-left: 80px;
+}
+
+.marginbox-right {
+  margin-right: 80px;
+}
+
+/*  NAV */
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100vw;
+  height: 60px;
+}
+
+nav h1 {
+  font-size: 1.6rem;
+}
+
+nav h1:hover {
+  background-color: #d1d1d1;
+  border-radius: 50%;
+  padding: 8px;
+  transition: 0.3s ease;
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+nav ul li {
+  list-style: none;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #6b6b6b;
+  font-size: 0.9rem;
+}
+
+nav ul li a:hover {
+  color: #000;
+  transition: 0.3s ease;
+}
+
+/*  HERO SECTION */
+
+#Hero-section {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 80px;
+  width: 100%;
+  padding: 60px;
+}
+
+.hero-box {
+  width: 35%;
+}
+
+#left-hero {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+#left-hero p span {
+  margin: 0 10px;
+}
+
+#left-hero p span a {
+  color: #000;
+}
+
+#left-hero p span a:hover {
+  background-color: #eae8e8;
+  border-radius: 20px;
+}
+
+#left-hero h1 {
+  font-size: 3.23rem;
+  font-weight: 700;
+}
+
+.tag-hero {
+  color: rgb(123, 201, 7);
+}
+
+
+
+.hero-location {
+  position: relative;
+}
+
+.hero-pickup,
+.hero-drop {
+  position: relative;
+}
+
+#left-hero input {
+  width: 350px;
+  padding: 15px 40px;
+  margin-bottom: 40px;
+  border-radius: 10px;
+  border: none;
+  background-color: #d9d9d9;
+}
+       
+.hero-border {
+  height: 100px;
+  border-left: 1px solid black;
+  position: absolute;
+  top: 26px;
+  left: 20px;
+}
+
+.in-pick {
+  position: absolute;
+  top: 9px;
+  left: 14px;
+}
+
+.in-drop {
+  position: absolute;
+  top: 10px;
+  left: 14px;
+}
+
+
+
+.btn {
+  padding: 15px;
+  border: none;
+}
+
+.primary-btn {
+  background-color: #000;
+  color: #fff;
+}
+
+.primary-btn:hover {
+  background-color: #333;
+  transition: 0.3s ease;
+}
+
+.second-btn {
+  background-color: #d1d1d1;
+  margin-left: 20px;
+}
+
+.second-btn:hover {
+  background-color: #b5b5b5;
+  transition: 0.3s ease;
+}
+
+
+
+
+.suggestions {
+  padding: 60px 0;
+}
+
+.suggestion-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.suggestion-card {
+  background: #f6f6f6;
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.suggestion-card h2 {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.suggestion-card p {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 15px;
+  max-width: 200px;
+}
+
+.suggestion-card button {
+  border: none;
+  background: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.suggestion-card img {
+  width: 80px;
+  height: auto;
+}
+
+
+.suggestion-card:nth-child(4) {
+  grid-column: span 1;
+}
+
+/*  RESERVE SECTION  */
+.reverse-section {
+  padding: 40px 80px;
+  font-family:Arial, sans-serif ;
+  background: #fff;
+}
+
+.section-title {
+  font-size: 28px;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+.reserve-container {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.reverse-card {
+  flex: 3;
+  background: #a9d7dd;
+  border-radius: 16px;
+  display: flex;
+  padding: 40px;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+}
+
+.reverse-content {
+  max-width: 55%;
+}
+
+.reserve-content h1 {
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.reserve-content h1 span {
+  font-weight: 700;
+}
+
+.subtitle {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.input-group {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.input-box{
+  background: #fff;
+  border-radius: 8px;
+  padding: 10px 14px;
+  width: 160px;
+}
+
+.input-box label {
+  font-size: 12px;
+  color: #555;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.input-box input,
+.input-box select {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 14px;
+}
+
+
+.next-btn {
+  width: 100%;
+  padding: 14px;
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+
+.reserve-image {
+  position: absolute;
+  right: -40px;
+  bottom: -40px;
+}
+
+.reserve-img {
+  width:330px;
+}
+
+
+.benefits-box {
+  flex: 1.3;
+  background: #fff;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 0 0 1px #eee;
+}
+
+.benefits-box h3 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.benefits-box ul {
+  list-style: none;
+  padding: 0;
+}
+
+.benefits-box li {
+  display: flex;
+  gap: 12px;
+  font-size: 15px;
+  margin-bottom: 18px;
+  line-height: 1.4;
+}
+
+.icon {
+  font-size: 18px;
+}
+
+.terms-link {
+  font-size: 14px;
+  color: #000;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* GROUP RIDE SECTION */
+.group-ride-section {
+  padding: 80px 100px;
+  background: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.group-ride-container {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+
+
+.group-ride-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.group-ride-image img {
+  width: 400px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+
+.group-ride-content {
+  flex: 1.2;
+}
+
+.group-ride-content h2 {
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 20px;
+  color: #000;
+}
+
+.group-ride-content p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+  max-width: 420px;
+  margin-bottom: 25px;
+}
+
+
+.learn-more {
+  font-size: 16px;
+  color: #000;
+  text-decoration: none;
+  border-bottom: 1px solid #000;
+  padding-bottom: 2px;
+}
+
+.learn-more:hover {
+  opacity: 0.7;
+}
+
+
+.travel-section {
+  padding: 80px 100px;
+  font-family: Arial, sans-serif;
+  background: #fff;
+}
+
+.travel-title {
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 50px;
+  color: #000;
+}
+
+.travel-cards {
+  display: flex;
+  gap: 40px;
+}
+
+
+.travel-card {
+  flex: 1;
+}
+
+.travel-card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.travel-card h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #000;
+}
+
+.travel-card p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+
+.travel-card button {
+  background: #000;
+  color: #fff;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.travel-card button:hover {
+  opacity: 0.85;
+}
+
+/* Business Section */
+.business-section {
+  background: #000;
+  color: #fff;
+  padding: 80px 100px;
+  font-family: "Poppins", sans-serif;
+}
+
+.business-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 80px;
+}
+
+
+.business-content {
+  max-width: 520px;
+}
+
+.business-content h2 {
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.business-content p {
+  font-size: 16px;
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.business-content p a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+
+.business-content ul {
+  list-style: disc;
+  padding-left: 20px;
+  margin-bottom: 30px;
+}
+
+.business-content ul li {
+  margin-bottom: 12px;
+}
+
+.business-content ul li a {
+  color: #fff;
+  text-decoration: underline;
+  font-size: 16px;
+}
+
+
+.business-actions {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.primary-btn {
+  background: #fff;
+  color: #000;
+  border: none;
+  padding: 12px 26px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.primary-btn:hover {
+  background: #e5e5e5;
+}
+
+.secondary-link {
+  color: #fff;
+  font-size: 15px;
+  text-decoration: underline;
+}
+
+
+.business-image img {
+  width: 520px;
+  max-width: 100%;
+  border-radius: 12px;
+}
+
+
+
+
+ /* FOOTER SECTION */
+  .footer {
+  background: #000;
+  color: #fff;
+  padding: 60px 100px;
+  font-family: "Poppins", sans-serif;
+}
+
+
+.footer-top {
+  margin-bottom: 40px;
+}
+
+.footer-top h2 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.footer-top a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-top a:hover {
+  text-decoration: underline;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 50px;
+}
+.footer-col h4 {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+.footer-col ul {
+  list-style: none;
+}
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+.footer-col ul li a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 14px;
+}
+.footer-col ul li a:hover {
+  color: #fff;
+}
+
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.social-icons i {
+ font-size: 18px;
+  margin-right: 15px;
+  cursor: pointer;
+}
+
+.social-icons i:hover {
+  color: #ccc;
+}
+
+.app-buttons img {
+  height: 40px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.footer-left p {
+  font-size: 13px;
+  color: #aaa;
+}
+
+
+.footer-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 15px;
+  font-size: 14px;
+}
+
+.footer-right span {
+  color: #ccc;
+  cursor: pointer;
+}
+
+.footer-right span:hover {
+  color: #fff;
+}
+
+.legal-links a {
+  color: #aaa;
+  margin-left: 15px;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.legal-links a:hover {
+  color: #fff;
+}
+
+@media screen and (max-width: 600px){
+  #header-left,#englishhead{
+    display: none;
+  }
+
+
+  header{
+    z-index: 1;
+  }
+  #right-header{
+    display: flex;
+    justify-content: flex-end;
+  }
+  .header-right div{
+    display: none;
+  }
+  .header-right button{
+    padding: 8px 14px;
+  }
+  .header-right button:hover{
+    background-color: #d5d5d5;
+    transition: 0.3s;
+  }
+
+   .marginbox-left,.marginbox-right{
+    margin: 0 20px;
+  }
+
+  nav ul{
+    display: none;
+  } 
+  .nav h1{
+    margin-left: 20px;
+  }
+
+  #Hero-section{
+    flex-direction: column;
+    padding: 20px;
+  }
+  .hero-box{
+    width: 100%;
+  }
+  #left-hero input{
+    width: 100%;
+  }
+  .hero-location{
+    margin-bottom: 20px;
+  }
+.hero-border{
+    display: none;
+  }
+  #right-hero img{
+    width: 100%;
+    height: auto;
+  }
+  .suggestions h1{
+    margin-left: 20px;
+  }
+
+  .suggestion-grid{
+    grid-template-columns: 1fr;
+    margin: 20px;
+  }
+  .reserve-container{
+    flex-direction: column;
+  }
+  .reverse-card, .benefits-box{
+    width: 100%;
+  }
+  .group-ride-container{
+    flex-direction: column;
+  }
+  .travel-cards{
+    flex-direction: column;
+  }
+  .business-container{
+    flex-direction: column;
+  }
+
+  #footer{
+    padding: 20px;
+  }
+ .footer-links{
+    flex-direction: column;
+  }
+  .footer-bottom{
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .footer-right{
+    align-items: flex-start;
+  }
+  .footer-left, .footer-right{
+    width: 100%;
+  }
+  .app-buttons img{
+    height: 30px;
+  }
+  .footer-top h2{
+    font-size: 20px;
+  }
+}
+
+
+  </style>
+</head>
+
+<body>
+    <header>
+    <div id="header-left" class="marginbox-left">
+      <h1>Uber</h1>
+      <!-- <div><a href=""></a>Ride</div>
+      <div><a href=""></a>Drive</div>
+      <div><a href=""></a>Business</div> -->
+      <div><a href="">Ride</a></div>
+      <div><a href="">Drive</a></div>
+      <div><a href="">Business</a></div>
+      <div><a href="">About</a></div>
+    </div>
+    <div id="right-header" class="marginbox-right">
+      <div><a href=""> <span style = "margin-right: 5px;"><i class="fa fa-globe" aria-hidden="true"></i></span>EN</a>
+      </div>
+      <div><a href="">Help</a></div>
+      <div><a href="">Login</a></div>
+      <button>Sign Up</button>
+    </div>
+  </header>
+  <nav>
+    <h1 class="marginbox-left">Ride</h1>
+    <ul class="marginbox-right">
+      <li><a href="">Request a ride
+        </a></li>
+      <li><a href="">Reserve a ride
+        </a></li>
+      <li><a href="">See prices
+        </a></li>
+      <li><a href="">Explore ride options
+        </a></li>
+      <li><a href="">Airport rides</a></li>
+    </ul>
+  </nav>
+  <section id="Hero-section" class="media-hero">
+    <div id="left-hero" class="hero-box marginbox-left">
+      <p>
+        <span><i class="fa fa-map-marker" aria-hidden="true"></i></span>Vadodara, IN
+        <span><a href="">Change city</a></span>
+      </p>
+      <h1>Request a ride for now or later</h1>
+      <p> <span class="tag-hero"><i class="fa fa-tag" aria-hidden="true"></i></span>Up to 50% off your first 5 Uber
+        rides. T&Cs apply.* <br> *Valid within 15 days of signup.</p>
+      <div class="hero-location">
+        <div class="hero-pickup">
+          <span class="in-pick"><i class="fa fa-circle-o" aria-hidden="true" ></i></span>
+          <input type="text" placeholder="Pickup loaction" >
+        </div>
+        <div class="hero-border"></div>
+        <div class="hero-drop">
+          <span class="in-drop">
+            <i class="fa fa-stop-circle-o" aria-hidden="true"></i>
+          </span>
+          <input type="text" placeholder="Dropoff loaction" >
+        </div>
+      </div>
+      <div>
+      <button class="btn primary-btn">See prices</button>
+      <button class="btn second-btn">Schedule for later</button>
+      </div>
+    </div>
+    <div id="right-hero" class="hero-box marginbox-right">
+      <img
+        src="https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=552/height=552/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy80MmEyOTE0Ny1lMDQzLTQyZjktODU0NC1lY2ZmZmUwNTMyZTkucG5n"
+        alt="">
+    </div>
+  </section>
+  
+<section class="suggestions">
+  <h1 class="marginbox-left">Suggestions</h1>
+
+  <div class="suggestion-grid marginbox-left marginbox-right">
+
+    <div class="suggestion-card">
+      <div>
+        <h2>Ride</h2>
+        <p>Go anywhere with Uber. Request a ride, hop in, and go.</p>
+        <button>Details</button>
+      </div>
+      <img src="https://mobile-content.uber.com/launch-experience/top_bar_rides_3d.png">
+    </div>
+
+    <div class="suggestion-card">
+      <div>
+        <h2>Reserve</h2>
+        <p>Reserve your ride in advance so you can relax on the day of your trip.</p>
+        <button>Details</button>
+      </div>
+      <img src="https://mobile-content.uber.com/uber_reserve/reserve_clock.png">
+    </div>
+
+    <div class="suggestion-card">
+      <div>
+        <h2>Intercity</h2>
+        <p>Get convenient, affordable outstation cabs anytime at your door.</p>
+        <button>Details</button>
+      </div>
+      <img src="https://mobile-content.uber.com/launch-experience/intercity.png">
+    </div>
+
+    <div class="suggestion-card">
+      <div>
+        <h2>Rentals</h2>
+        <p>Request a trip for a block of time and make multiple stops.</p>
+        <button>Details</button>
+      </div>
+      <img src="https://mobile-content.uber.com/launch-experience/Hourly2021.png">
+    </div>
+
+  </div>
+</section>
+
+<!-- Reverse Section -->
+<section class="reverse-section">
+   <h2 class="section-title">Plan for later</h2>
+
+  <div class="reserve-container">
+
+    <div class="reverse-card">
+      <div class="reverse-content">
+        <h1>
+          Get your ride right <br />
+          <span>with Uber Reserve</span>
+        </h1>
+        <p class="subtitle">Choose date and time</p>
+        <div class="input-group">
+          <div class="input-box">
+            <label>Date</label>
+            <input type="date"/>
+          </div>
+
+          <div class="input-box">
+            <label>Time</label>
+            <select>
+              <option>Select time</option>
+            </select>
+            </div>
+        </div>
+        <button class="next-btn">Next</button>
+
+      </div>
+      <div class="reverse-image">
+       <img src="https://tb-static.uber.com/prod/udam-assets/5152cc71-a5b0-4fbd-aeb8-bee896efcd48.png" alt="Uber Reserve illustration" class="reserve-img">
+      </div>
+    </div>
+
+    <div class="benefits-box">
+      <h3>Benefits</h3>
+      <ul>
+        <li>
+          <span class="icon">📅</span>
+          Choose your exact pickup time up to 90 days in advance.
+        </li>
+         <li>
+          <span class="icon">⏰</span>
+          Extra wait time included to meet your ride.
+        </li>
+
+        <li>
+          <span class="icon">💳</span>
+          Cancel at no charge up to 60 minutes in advance.
+        </li>
+      </ul>
+
+      <a href="#" class="terms-link">see terms</a>
+    </div>
+  </div>
+</section>
+
+
+<section class="group-ride-section">
+  <div class="group-ride-container">
+
+    
+    <div class="group-ride-image">
+      <img src="
+https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=2144/height=1206/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy9mNzdhYTM4MC1hMzc4LTQ3YmYtOGI4OC1hYWJhMTU4N2VmZGQucG5n" alt="Group ride preview">
+    </div>
+
+    
+    <div class="group-ride-content">
+      <h2>Ride with friends<br>seamlessly</h2>
+
+      <p>
+        Riding with friends just got easier: set up a group ride in the
+        Uber app, invite your friends, and arrive at your destination.
+        Friends who ride together save together.
+      </p>
+
+      <a href="#" class="learn-more">Learn more</a>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="travel-section">
+  <h2 class="travel-title">
+    Use the Uber app to help you travel your way
+  </h2>
+
+  <div class="travel-cards">
+
+    <!-- Card 1 -->
+    <div class="travel-card">
+      <img src="
+https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=1072/height=1072/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy81NGY2MDE2MS1jZjZiLTQ0MDEtYTMwOS04YmIxOTZjMDAxNGMuanBn" alt="Ride options">
+      <h3>Ride options</h3>
+      <p>
+        There’s more than one way to move with Uber, no matter where
+        you are or where you’re headed next.
+      </p>
+      <button>Search ride options</button>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="travel-card">
+      <img src="
+https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=1072/height=1072/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy9mOWJhMjdjNC02NjVjLTRjY2EtODE2MS05ZTNmODdmNDk5OTQucG5n" alt="Airports">
+      <h3>700+ airports</h3>
+      <p>
+        You can request a ride to and from most major airports.
+        Schedule a ride to the airport for one less thing to worry about.
+      </p>
+      <button>Search airports</button>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="travel-card">
+      <img src="
+https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=1072/height=1072/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy9iOGMzOWRlMC02ZTEzLTQ4NWItYmE0NS02NjUxMTE3MGM2MmEuanBn" alt="Cities">
+      <h3>15,000+ cities</h3>
+      <p>
+        The app is available in thousands of cities worldwide, so you
+        can request a ride even when you’re far from home.
+      </p>
+      <button>Search cities</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- Business Section -->
+<section class="business-section">
+
+  <div class="business-container">
+
+    
+    <div class="business-content">
+      <h2>Looking for business<br>solutions?</h2>
+
+      <p>
+        Get information about how companies leverage
+        <a href="#">Uber for Business</a>:
+      </p>
+
+      <ul>
+        <li><a href="#">Business travel</a></li>
+        <li><a href="#">Courtesy rides</a></li>
+        <li><a href="#">Meal programs</a></li>
+        <li><a href="#">Item delivery</a></li>
+      </ul>
+
+      <div class="business-actions">
+        <button class="primary-btn">Get started</button>
+        <a href="#" class="secondary-link">Check out our solutions</a>
+      </div>
+    </div>
+
+    
+    <div class="business-image">
+      <img src="https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=552/height=311/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy9kNjQ4ZjViNi1iYjVmLTQ1MGUtODczMy05MGFlZmVjYmQwOWUuanBn" alt="Uber for Business illustration">
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<!-- Footer -->
+<footer class="footer">
+
+  <div class="footer-top">
+    <h2>Uber</h2>
+    <a href="#">Vist Help Center</a>
+  </div>
+
+  <div class="footer-links">
+
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About us</a></li>
+         <li><a href="#">Our offerings</a></li>
+          <li><a href="#">Newsroom</a></li>
+           <li><a href="#">Investors</a></li>
+            <li><a href="#">Blog</a></li>
+             <li><a href="#">Careers</a></li>
+              <li><a href="#">Uber One</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Products</h4>
+      <ul>
+        <li><a href="#">Ride</a></li>
+         <li><a href="#">Drive</a></li>
+          <li><a href="#">Eat</a></li>
+           <li><a href="#">Uber for Business</a></li>
+            <li><a href="#">Uber Freight</a></li>
+             <li><a href="#">Gift cards</a></li>
+              <li><a href="#">Uber Health</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Global citizenship</h4>
+      <ul>
+        <li><a href="#">Safety</a></li>
+         <li><a href="#">Sustainability</a></li> 
+      </ul>
+    </div>
+
+  <div class="footer-col">
+    <h4>Travel</h4>
+    <ul>
+      <li><a href="#">Reserve</a></li>
+       <li><a href="#">Airports</a></li>
+         <li><a href="#">Cities</a></li>
+    </ul>
+  </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="footer-left">
+      <div class="social-icons">
+        <i class="fa fa-linkedin"></i>
+        <i class="fa fa-youtube-play"></i>
+        <i class="fa fa-instagram"></i>
+        <i class="fa fa-twitter"></i>
+      </div>
+
+      <div class="app-buttons">
+        <img src="https://tb-static.uber.com/prod/udam-assets/07335cd8-47d5-51a0-a07b-125195eb4cea.svg" alt="Google Play">
+        <img src="https://tb-static.uber.com/prod/udam-assets/e723f2d5-90c4-5d3b-ad4d-c36fa5597879.svg" alt="App Store">
+      </div>
+
+      <p>© 2026 Uber Technologies Inc.</p>
+    </div>
+
+    <div class="footer-right">
+      <span class="fa fa-globe" aria-hidden="true"> English</span>
+      <span class="fa fa-map-marker" aria-hidden="true"> Vadodara</span>
+
+      <div class="legal-links">
+        <a href="#">Privacy</a>
+        <a href="#">Accessibility</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+  </div>
+</footer>
+ 
+</body>
+</html>      
